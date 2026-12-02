@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Metamorfose Records</title>
+  <meta name="description" content="Fale com a Metamorfose Records: conte sobre seu projeto musical e peça um orçamento por formulário, e-mail ou WhatsApp.">
+  <meta name="theme-color" content="#0e0e0e">
+
+  <link rel="icon" type="image/png" href="imagens\favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="Metamorfose Records — página inicial">
+        <img src="imagens\Logo Metamorfose Laranja.png" alt="" width="40" height="40">
+        <span class="brand-name">Metamorfose<span>Records</span></span>
+      </a>
+      <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <a href="index.html">Home</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="portfolio.html">Portfólio</a>
+        <a href="contato.html" aria-current="page">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero--small">
+      <div class="hero-content">
+        <h1>Fale com a gente</h1>
+        <p>Conte sobre seu projeto e vamos criar algo juntos.</p>
+      </div>
+    </section>
+
+    <section class="section dark">
+      <div class="container two-columns" style="align-items:start;">
+
+        <!-- FORMULÁRIO -->
+        <div class="reveal">
+          <h3>Entre em contato</h3>
+          <form class="contact-form">
+            <label class="sr-only" for="nome">Seu nome</label>
+            <input id="nome" name="nome" type="text" placeholder="Seu nome" autocomplete="name" required>
+
+            <label class="sr-only" for="email">Seu e-mail</label>
+            <input id="email" name="email" type="email" placeholder="Seu e-mail" autocomplete="email" required>
+
+            <label class="sr-only" for="assunto">Assunto</label>
+            <input id="assunto" name="assunto" type="text" placeholder="Assunto">
+
+            <label class="sr-only" for="mensagem">Descreva seu projeto</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Descreva seu projeto" rows="5" required></textarea>
+
+            <button type="submit" class="btn primary">Enviar mensagem</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <!-- INFORMAÇÕES -->
+        <div class="reveal">
+          <h3>Informações</h3>
+          <ul class="info-list">
+            <li>📍 Av Atlântica, 6132 - Parque Atlantico, São Paulo-SP </li>
+            <li>📞 <a href="tel:+5511934917653">(11) 93491-7653</a></li>
+            <li>✉️ <a href="mailto:metamorfoserecords@yahoo.com">metamorfoserecords@yahoo.com</a></li>
+          </ul>
+          <p class="lead">
+            Estamos disponíveis para projetos musicais, trilhas sonoras,
+            produções comerciais e artísticas.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="cta">
+      <h3>Prefere falar direto no WhatsApp?</h3>
+      <a href="https://wa.me/5511934917653?text=Ol%C3%A1!%20Gostaria%20de%20falar%20sobre%20um%20projeto%20musical."
+         class="btn outline" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="portfolio.html">Portfólio</a>
+      <a href="contato.html">Contato</a>
+    </div>
+    <p>© 2026 Metamorfose Records. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
